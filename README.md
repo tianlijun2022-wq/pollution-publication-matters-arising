@@ -1,4 +1,4 @@
-# Co-trends, not causation: PM2.5 pollution and researcher productivity in China | Commented paper DOI: 10.1038/s41562-026-02576-4 | Purpose: reproduce national co-trends and identification-strategy checks | Runtime: Python 3.12.16; dependencies: numpy, pandas, matplotlib, scipy, pyhdfe
+# Co-trends, not causation: PM2.5 pollution and researcher productivity in China
 
 This repository contains the figures, source tables, processed data, and reproduction scripts accompanying the Matters Arising comment **“Co-trends, not causation: PM2.5 pollution and researcher productivity in China.”** The comment concerns [Impacts of PM2.5 air pollution on high-skilled worker productivity in China](https://doi.org/10.1038/s41562-026-02576-4).
 
