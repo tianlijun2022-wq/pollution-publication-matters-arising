@@ -1,0 +1,9 @@
+year,national_publications_approx,national_publications_index_2015_100,national_chap_area_weighted_mean_pm25,national_chap_pm25_index_2015_100,valid_grid_cells,national_chap_source_url
+2015,254187.1921,100,42.69088933,100,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2015_V4.nc/content
+2016,277832.5123,109.3023256,40.14684196,94.04077212,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2016_V4.nc/content
+2017,311330.0493,122.4806202,35.96193288,84.23795672,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2017_V4.nc/content
+2018,358620.6897,141.0852713,32.94218119,77.16442947,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2018_V4.nc/content
+2019,441379.3103,173.6434109,29.53615108,69.18607586,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2019_V4.nc/content
+2020,492610.8374,193.7984496,29.02184434,67.98135339,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2020_V4.nc/content
+2021,571428.5714,224.8062016,27.19840088,63.71008266,9552851,https://zenodo.org/api/records/6398971/files/CHAP_PM2.5_Y1K_2021_V4.nc/content
+2022,652216.7488,256.5891473,25.03160747,58.63454209,9552851,https://zenodo.org/api/records/21770406/files/CHAP_PM2.5_Y1K_2022_V4.nc/content
